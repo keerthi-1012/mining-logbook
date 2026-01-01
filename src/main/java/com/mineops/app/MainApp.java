@@ -33,6 +33,9 @@ public class MainApp {
                 System.out.print("Location: ");
                 m.setLocation(sc.nextLine());
 
+                System.out.print("Status: ");
+                m.setStatus(sc.nextLine());
+
                 dao.save(m);
             }
             else if (ch == 0) {
